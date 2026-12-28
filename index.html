@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8a9a86">
+  <title>For Motheo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Kalam:wght@300;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="notebook" aria-labelledby="page-title">
+    <header class="paper-header">
+      <div class="topline"><span>01 / A VERY SMALL WEB EXPERIMENT</span><span>MADE FOR MOTHEO</span></div>
+      <h1 id="page-title">Hey, Motheo</h1>
+      <aside class="sticky-note" aria-label="A small disclaimer">
+        I promised you a demo.<br>
+        <span>Warning: it might be corny.</span>
+      </aside>
+
+      <p class="hand-copy">I could've shown you any boring thing. <s>A calculator.</s> But I'd rather make something about you.</p>
+      <p class="hand-copy instruction">This is your cloth. Tap or drag on it and see.</p>
+
+      <section class="cloth-wrap" aria-label="Interactive pattern-making activity">
+        <div class="cloth-label"><span>YOUR CLOTH</span><span>TOUCH / DRAG / CREATE</span></div>
+        <div class="cloth-frame">
+          <canvas id="cloth" width="640" height="640" role="img"
+            aria-label="A blue cloth with the name Motheo. Tap or drag to print small white patterns onto it.">
+          </canvas>
+        </div>
+        <div class="cloth-meta">
+          <span id="pattern-count" aria-live="polite">0 motifs printed</span>
+          <span>ONE OF ONE · MM</span>
+        </div>
+      </section>
+
+      <div class="controls" aria-label="Cloth controls">
+        <button id="fill" type="button">do it for me</button>
+        <button id="clear" type="button">start over</button>
+      </div>
+      <p class="control-hint">Or take your time and make your own pattern. There is no wrong way to do it.</p>
+
+      <p class="hand-copy meaning">Motheo means <span class="underline">foundation</span>, so this is just the base. You make the pattern.</p>
+      <p class="hand-copy thank-you">Thank you for being my favourite person to show off to.<br>
+        <span class="signature">— me <s>(professional website guy)</s></span>
+      </p>
+
+      <footer class="paper-footer">
+        <span>A LITTLE SOMETHING MADE BY HAND</span>
+        <span>END OF NOTE · 001</span>
+      </footer>
+    </header>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
